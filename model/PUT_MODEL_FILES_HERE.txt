@@ -1,0 +1,1 @@
+Copy model.json, weights.bin and metadata.json from your Teachable Machine export into this folder. Do not rename them.
