@@ -734,7 +734,7 @@ function seasonText(e){
 }
 
 var BEES=ENTRIES.filter(function(e){return e.kind==='bee'});
-var HELPER=['yfbb','crotchs','honey'];   /* the three classes the photo helper knows */
+var HELPER=['yfbb','crotchs','honey','hoverfly'];   /* the four classes the photo helper knows */
 var BUMBLES=ENTRIES.filter(function(e){return e.bumble});
 function isBumble(e){return !!e&&e.sci.indexOf('Bombus')===0}
 function kindLabel(e){return e.cuckoo?'Cuckoo bumble bee':(isBumble(e)?'Bumble bee':(e.id==='honey'?'Honey bee, for comparison':(e.kind==='bee'?'Other bee':'Look-alike, not a bumble bee')))}
@@ -1346,7 +1346,7 @@ function viewAbout(){
     +'<li><b>Photos:</b> '+esc(photoNote())+'</li>'
     +'<li>The illustrations and hair maps for the Vosnesensky (yellow-faced) bumble bee, the Crotch bumble bee and the honey bee are AI-generated artwork made for this project.</li>'
     +'<li>Photos you add yourself stay on your device.</li></ul>'
-    +'<p>The photo helper is a Teachable Machine model trained by our team. It knows only three bees (yellow-faced, Crotch and honey bee) and can be wrong, so check it against the field guide.</p>'
+    +'<p>The photo helper is a Teachable Machine model trained by our team. It knows only four kinds of insect (the yellow-faced and Crotch bumble bees, the honey bee and hover flies) and can be wrong, so check it against the field guide.</p>'
     +'</div><div class="foot">'+back+'</div></section>';
 }
 
